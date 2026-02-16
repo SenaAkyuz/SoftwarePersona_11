@@ -1,8 +1,9 @@
 ## Uygulama Görselleri
 
+## Uygulama Görselleri
 
-![Login](lib/assets/vehicle/Ekran Alıntısı.PNG)
-![Home](lib/assets/vehicle/Ekran Alıntısı2.PNG)
-![Detail](lib/assets/vehicle/Ekran Alıntısı3.PNG)
-![ShoppingCard](lib/assets/vehicle/Ekran Alıntısı4.PNG)
-![Favorites](lib/assets/vehicle/Ekran Alıntısı5.PNG)
+![Login](lib/assets/vehicle/ekran1.png)
+![Home](lib/assets/vehicle/ekran2.png)
+![Detail](lib/assets/vehicle/ekran3.png)
+![Cart](lib/assets/vehicle/ekran4.png)
+![Fav](lib/assets/vehicle/ekran5.png)
